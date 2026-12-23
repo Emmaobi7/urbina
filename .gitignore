@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+.netlify/
+
+# Local briefs and workspace metadata
+/p[0-9]*.txt
+/.aws/
+/.codex/
+/.agents/
